@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useEffect, useState } from "react";
+import { useRef } from "react";
 import { motion, useScroll, useTransform, Variants } from "framer-motion";
 import { Fireflies } from "@/components/ui/Fireflies";
 import Link from "next/link";
